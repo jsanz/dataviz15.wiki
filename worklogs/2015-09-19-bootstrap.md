@@ -48,6 +48,10 @@ The search terms used to find these articles were `Climate Change`, `weather sta
 * [Peterson08]: Changes in North American extremes derived from daily weather data
 * [Hansen10]: Global Surface Temperature Change. J. Hansen, R. Ruedy, M. Sato and K. Lo
 
+
+A review of the references cited are supportive of the hypothesis of my exercise, including it's effect on household energy consumption and mortality rates in the US ([Deschenes07]). At [Peterson08] a noticeable increase on precipitations has been also detected in the US, I will try to confirm this for other weather stations. Similarly [Hansen10] states a clear worldwide rise in temperatures.
+
+
 [GSOD]: http://www7.ncdc.noaa.gov/CDO/cdoselect.cmd?datasetabbv=GSOD&countryabbv=&georegionabbv=
 [Houghton01]: http://cedadocs.badc.rl.ac.uk/981/
 [Hijmans05]: http://bio.research.ucsc.edu/~barrylab/classes/climate_change/HijmansIJC2005.pdf
