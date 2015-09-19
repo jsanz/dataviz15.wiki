@@ -1,6 +1,12 @@
+## Introduction
+
+This is the first post on the [worklogs] for the [Data Management and Visualization][dmv] course. On this first post I will describe the dataset I've selected for the course, the research question I will try to solve and the literature I've found interesting to prepare myself for the research.
+
+[dmv]: https://www.coursera.org/learn/data-visualization
+
 ## Dataset selection
 
-I decided to use a different dataset from the proposed ones from the course. Last year I did a [climate visualization] where I worked with an interesting dataset: [Daily Global Weather Measurements, 1929-2009 (NCDC, GSOD)][weathermeasurements].
+I decided to use a different dataset from the proposed ones from the course. Last year I did a [climate visualization] where I worked with an interesting dataset: [Daily Global Weather Measurements, 1929-2009 (NCDC, GSOD)][weathermeasurements] and I've found this one more challenging and variated as well as better related with my area of expertise which is Geographical Information Systems and mapping.
 
 This dataset is *way more* complex than the typical just one CSV files of the course proposal. To download this dataset you need to set up an Amazon EC2 server instance and attach to it an EBS volume (like a hard disk in the cloud) so you get access to a file structure. Once I set up the server and mounted this volume, I downloaded all the files and stored on my own work station. The dataset is formed by 404.871 files (around 16GB of data) so this won't be trivial to process.
 
@@ -18,10 +24,27 @@ It's actually possible to retrieve even more updated data using directly the [NO
 
 ## Codebook
 
-I will start my [codebook](codebook) reviewing the stations distribution and then extract from the file system a final dataset that filters only the stations and variables I will use on my research question.
+I will start my [codebook](codebook) reviewing the stations distribution and then extract from the file system or the NOAA website a final dataset that filters only the stations and variables I will use on my research question.
 
 ## Research question
 
 I will try to find patterns that conclude a clear change in temperature descriptors (maximum, mínimum, etc) over the years on different key stations distributed over the world. I will try to find correlations between those changes and other variables like precipitation (rain or snow) and storms (thunders or tornados).
 
+## Literature
 
+I'm not an expert on weather or geography so the literature I will review can only be a first approach to this problem that will improve over the duration of the course if needed.
+
+
+* [GSOD]: The main page of this dataset from the USA National Climatic Data Center.
+* [Houghton01]: Climate Change 2001: The Scientific Basis. Houghton, JT and Ding, Y and Griggs, DJ and Noguer, M and van der Linden, PJ and Dai, X and Maskell, K and Johnson, CA, eds. (2001) Climate Change 2001: The Scientific Basis. The Press Syndicate of the University of Cambridge.
+* [Hijmans05]: Very High Resolution Interpolated Climate Surfaces For global Land Areas. Robert J. Hijmans, Susan E. Cameron, Juan L. Parra, Peter G. Jones and Andy Jarvis
+* [Deschenes07]: Climate Change, Mortality, And Adaptation: evidence From Annual Fluctuations In Weather In The US. Olivier Deschênes and Michael Greenstone
+* [Peterson08]: Changes in North American extremes derived from daily weather data
+* [Hansen10]: Global Surface Temperature Change. J. Hansen, R. Ruedy, M. Sato and K. Lo
+
+[GSOD]: http://www7.ncdc.noaa.gov/CDO/cdoselect.cmd?datasetabbv=GSOD&countryabbv=&georegionabbv=
+[Houghton01]: http://cedadocs.badc.rl.ac.uk/981/
+[Hijmans05]: http://bio.research.ucsc.edu/~barrylab/classes/climate_change/HijmansIJC2005.pdf
+[Deschenes07]: http://www.nber.org/papers/w13178.pdf
+[Peterson08]: http://onlinelibrary.wiley.com/doi/10.1029/2007JD009453/full
+[Hansen10]: http://onlinelibrary.wiley.com/doi/10.1029/2010RG000345/full
