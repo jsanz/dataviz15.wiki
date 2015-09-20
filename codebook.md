@@ -2,11 +2,15 @@ This is the codebook for the course.
 
 ## Variables
 
+The observations are stored on a structure like this:
+
+- For every year there's a folder ranging from 1929 to 2009
+- On every folder there's a file for every station with records
+- Observations are stored on a text file with values of fix width so some processing will be needed to read them
+
 So far, these will be the variables used for the analysis.
 
 <pre>
-
-
 FIELD   DESCRIPTION
 
 STN---  Station number (WMO/DATSAV3 number)
@@ -136,5 +140,32 @@ FRSHTT  Indicators (1 = yes, 0 = no/not
         Thunder ('T' - 5th digit).
         Tornado or Funnel Cloud ('T' - 6th       
         digit).
-
 </pre>
+
+## Stations description
+
+The stations are stored on a CSV, text and XLS formats on the [data folder].
+
+<pre>
+"USAF","WBAN","STATION NAME","CTRY","FIPS","STATE","CALL","LAT","LON","ELEV(.1M)"
+"000000","99999","NYGGBUKTA GREENLAND- STA","GL","GL","","","+73483","+021567","+00030"
+"000010","99999","JAN HAYEN","NO","NO","","","+70983","-007700","+00229"
+"000020","99999","ISFJORD RADIO SPITZBERGEN","NO","NO","","","+78067","+013633","+00079"
+"000030","99999","BJORNOYA BARENTS SEA","NO","NO","","","+74467","+019283","+00290"
+...
+</pre>
+
+The columns variables described below:
+
+<pre>
+USAF = Air Force Datsav3 station number
+WBAN = NCDC WBAN number
+CTRY = WMO historical country ID, followed by FIPS country ID
+ST = State for US stations
+CALL = ICAO call sign
+LAT = Latitude in thousandths of decimal degrees
+LON = Longitude in thousandths of decimal degrees
+ELEV = Elevation in tenths of meters
+</pre>
+
+[data folder]: https://github.com/jsanz/dataviz15/tree/master/data/ncdc
