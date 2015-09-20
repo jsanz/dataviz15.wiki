@@ -34,6 +34,9 @@ My hypothesis then, following current beliefs is that **temperature is raising s
 
 As as second topic, I will try to find **correlations between those changes and other weather variables** like precipitation (rain or snow) and storms (thunders or tornados).
 
+![](http://i.imgur.com/x0ZbxmU.jpg)
+_Politicians discussing global warming in Berlin, by Isaac Cordal_
+
 ## Literature
 
 I'm not an expert on weather or geography so the literature I will review can only be a first approach to this problem that will improve over the duration of the course if needed.
