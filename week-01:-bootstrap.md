@@ -61,3 +61,31 @@ A review of the references cited are supportive of the hypothesis of my exercise
 [Deschenes07]: http://www.nber.org/papers/w13178.pdf
 [Peterson08]: http://onlinelibrary.wiley.com/doi/10.1029/2007JD009453/full
 [Hansen10]: http://onlinelibrary.wiley.com/doi/10.1029/2010RG000345/full
+
+
+## Feedback from peer reviews
+
+### Reviewer 1
+
+> While like you, I don't know much about weather data, I would have liked to see a brief summary of the articles you cited.
+
+Well I did an overview after the citations.
+
+> I gave one point in the question "Has the learner clearly stated a research question and hypothesis? " because there was no hypothesis stated in your blog.
+
+It's in bold and after the section with *hypothesis* on the title.
+
+### Reviewer 2
+
+> I write with a little hesitation as you have clearly more experience with complex datasets than I do but I'll give you my thoughts anyway:
+> I think a research question should be as specific as possible and you should avoid terms like [etc.], [different key stations] and [other variables like precipations] The research question could be improved by specificly indicating which temperature descriptors you will analyse, over what years and from what stations. 
+
+About being specific, fair enough, that's good advice indeed.
+
+Regarding the temperature, it's on the codebook the variables I will use. And finally, regarding the stations, well there's 9000 I will use course tools and lessons to extract the ones I want to use, nothing I can do on my first week.
+
+### Reviewer 3
+
+> Is there a pattern to changes in temperature descriptors over the years as recorded at different key weather stations around the world?
+
+That's the hypothesis and it's also stated on the literature overview.
