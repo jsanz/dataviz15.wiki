@@ -1,3 +1,12 @@
+## Contents
+
+* [Introduction](#introduction)
+* [Dataset selection](#dataset-selection)
+* [Codebook](#codebook)
+* [Research question, hypothesis and other topics](#research-question-hypothesis-and-other-topics)
+* [Literature](#literature)
+* [Feedback from peer reviews](#feedback-from-peer-reviews)
+
 ## Introduction
 
 This is the first post on the [worklogs](worklogs) for the [Data Management and Visualization][dmv] course. On this first post I will describe the dataset I've selected for the course, the research question I will try to solve and the literature I've found interesting to prepare myself for the research.
