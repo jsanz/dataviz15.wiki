@@ -74,6 +74,8 @@ A review of the references cited are supportive of the hypothesis of my exercise
 
 ## Feedback from peer reviews
 
+This is the feedback I received from my reviewers with a 6/8 points achieved.
+
 ### Reviewer 1
 
 > While like you, I don't know much about weather data, I would have liked to see a brief summary of the articles you cited.
