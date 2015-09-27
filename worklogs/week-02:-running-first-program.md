@@ -1,4 +1,4 @@
-This week the task was related with doing some statistics with my dataset. My selected dataset was not ready to be used directly as with course proposed ones so I had to do quite a bit of coding to get it, probably going ahead of some of the course contents.
+This week the task was related with doing some statistics with my dataset. My [selected dataset][worklog 1] was not ready to be used directly as with course proposed ones so I had to do quite a bit of coding to get it, probably going ahead of some of the course contents.
 
 ## Run the program
 
@@ -32,6 +32,7 @@ The CartoDB map is available [here][map] and the [stations] and [climate regions
 
 Comments and questions are welcome.
 
+[worklog 1]: ./week-01:-bootstrap
 [ipython]: (http://ipython.org/notebook.html)
 [ipython script]: http://nbviewer.ipython.org/github/jsanz/dataviz15/blob/master/assignments/week02/EDA.ipynb#Descriptors-for-the-preferred-stations-data-frame
 [python script]: https://github.com/jsanz/dataviz15/blob/master/assignments/week02/EDA.py
