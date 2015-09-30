@@ -32,6 +32,7 @@ The CartoDB map is available [here][map] and the [stations] and [climate regions
 
 Comments and questions are welcome.
 
+
 [worklog 1]: ./week-01:-bootstrap
 [ipython]: (http://ipython.org/notebook.html)
 [ipython script]: http://nbviewer.ipython.org/github/jsanz/dataviz15/blob/master/assignments/week02/EDA.ipynb#Descriptors-for-the-preferred-stations-data-frame
@@ -40,3 +41,29 @@ Comments and questions are welcome.
 [stations]: https://team.cartodb.com/u/jsanz/tables/stations/public
 [climate regions]: https://team.cartodb.com/u/jsanz/tables/climate_regions/public
 [classified climate regions]: http://koeppen-geiger.vu-wien.ac.at/pics/1901-1925.jpg
+
+## Feedback from my reviewers
+
+### Reviewer 1
+
+> good - would be nice if you talked about distributions that you might have observed from your analysis. 
+
+They weren't that interesting to talk about, sincerely. I expect to find more interesting data when I pull the real weather observations from those stations. 
+
+### Reviewer 2
+
+> Percentages?
+
+I considered them unnecessary, the absolute numbers for those variables were more meaningful and adding a `*100/len(data)` wasn't so difficult, no?
+
+### Reviewer 3
+
+> Interesting dataset to work upon! I enjoyed reading, and bookmarked your repository for future reference :)
+> Not that experienced to understand all work you did to prepare the dataset, but great work and presentation!
+
+Thanks, much appreciated :smile: 
+
+>
+> I noticed that you "limited" your research on stations with +40 years records. You are missing, by this selection, a lot of Africa and getting only handful of stations to the far north (close to the north pole; where I would expect to see gradient of temperature change). Worth to consider wider selection like minimum number of stations per continent/geographical area - if it is possible.
+
+It's possible but I wanted first to have the best date range coverage and second to not use extreme weather stations assuming they would be harder to study but I have to admit that's completely subjective.
