@@ -8,7 +8,7 @@ There's also a normal script version available [here][python script]. That code 
 
 
 
-[weeklog 2]: ./week-02:-running-first-program.
+[weeklog 2]: ./week-02:-running-first-program
 [ipython]: http://ipython.org/notebook.html
 [ipython script]: http://nbviewer.ipython.org/github/jsanz/dataviz15/blob/master/assignments/week03/EDA%202.ipynb#Getting-the-observations-for-the-selected-stations
 [python script]: https://github.com/jsanz/dataviz15/blob/master/assignments/week03/EDA%202.py
