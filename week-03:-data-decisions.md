@@ -29,12 +29,9 @@ I've created the following frequency distributions:
 
 ## Summary
 
-There's some problem not yet detected on the parsing of the temperatures because the values doesn't make sense. I'm still figuring out what's wrong with the data reading because the temperature range is too low but as for the assignment objectives, I think the results presented show the different procedures expected.
+Except for the temperatures, the variables analysed the data seems correct, no missing values are present and further analysis can be made with different grouping approaches in order to detect differences over the climatic regions and the dates taken as a year range or grouping over different periods of the year. On the other hand, there's some problem not yet detected on the parsing of the temperatures because the values doesn't make sense. 
 
-For the other variables analysed the data seems correct, no missing values are present and further analysis can be made with different grouping approaches in order to detect differences over the climatic regions and the dates taken as a year range or grouping over different periods of the year.
-
-The dataset is huge and not easy to manage, with more than a million of observations some caution needs to be taken to perform data in a reasonable amount of time.
-
+I'm still figuring out what's wrong with the data reading because the temperature range is too low but as for the assignment objectives, I think the results presented show the different procedures expected. The data-set is huge and not easy to manage, with more than a million of observations some caution needs to be taken to perform data in a reasonable amount of time.
 
 [weeklog 2]: ./week-02:-running-first-program
 [ipython]: http://ipython.org/notebook.html
