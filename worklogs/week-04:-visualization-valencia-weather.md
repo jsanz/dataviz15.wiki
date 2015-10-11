@@ -18,7 +18,7 @@ I've selected temperatures (mean, max and min) to render as bar charts. They wer
 
 ![](http://i.imgur.com/ClOJNZR.png)
 
-Looking for a variable with a different distribution, I visualized the maximum daily wind speed, that it's skewed to the left around the mean value at 12 knots (Valencia hosted the America's cup for a reason).
+Looking for a variable with a different distribution, I visualized the maximum daily wind speed, that it's skewed to the right around the mean value at 12 knots (Valencia hosted the America's cup for a reason).
 
 ![](http://i.imgur.com/vXZ44vZ.png)
 
