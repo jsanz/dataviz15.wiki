@@ -1,1 +1,1 @@
-Data Management and Visualization course materials by [Jorge Sanz](http://jorgesanz.net)
+Data Analysis materials by [Jorge Sanz](http://jorgesanz.net)
